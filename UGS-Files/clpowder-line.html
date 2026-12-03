@@ -100,6 +100,10 @@
   .stack .btn kbd { font:inherit; color:var(--muted); font-size:12px; }
   details { margin-top:14px; border-top:1px solid var(--line); padding-top:10px; }
   summary { cursor:pointer; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); font-weight:800; }
+  .ver { margin-left:6px; padding:1px 6px; border:1px solid var(--line-strong); border-radius:5px; color:var(--text); font-size:11px; font-weight:800; }
+  .news { list-style:none; display:grid; gap:7px; margin-top:10px; font-size:13px; color:var(--muted); }
+  .news b { color:var(--text); }
+  .news .old { font-size:12px; }
   .controls { display:grid; grid-template-columns:auto 1fr; gap:6px 14px; font-size:13px; margin-top:10px; }
   .controls kbd { font:inherit; font-weight:800; color:var(--text); }
   .controls span { color:var(--muted); }
@@ -162,7 +166,7 @@
 
 <div class="screen" id="menu">
   <div class="panel">
-    <div class="brand"><h1>POWDER <b>LINE</b></h1><p>Pick a mountain, drop in, land it clean.</p></div>
+    <div class="brand"><h1>POWDER <b>LINE</b></h1><p>Pick a mountain, drop in, land it clean. <span class="ver">v2.0</span></p></div>
     <h2>Map</h2>
     <div id="maps"></div>
     <h2>Ride on</h2>
@@ -175,6 +179,16 @@
       <div class="setting">Graphics<div class="seg" role="group" aria-label="Graphics"><button type="button" data-quality="low">Low</button><button type="button" data-quality="medium">Medium</button><button type="button" data-quality="high">High</button></div></div>
       <div class="setting">Sound<div class="seg" role="group" aria-label="Sound"><button type="button" data-sound="on">On</button><button type="button" data-sound="off">Off</button></div></div>
     </div>
+    <details>
+      <summary>What's new in 2.0</summary>
+      <ul class="news">
+        <li><b>Five maps</b> with their own layout, time of day and best score: Powder Line, Steel Garden, Big Air, Moonlight and Backcountry.</li>
+        <li><b>Checkpoints.</b> Press C to go back to the last gate you passed.</li>
+        <li><b>Better physics:</b> carves that can wash out, hockey stops, deep snow off the piste, late pops off a lip, softer landings and landing slopes sized to each jump.</li>
+        <li><b>New look:</b> a lower field of view (adjustable), lighting for each time of day, landing shake and a new HUD, pause menu, results card and settings.</li>
+        <li class="old">1.1: snowboards and other riders on the hill. 1.0: the first run, with Blender models and Poly Haven textures.</li>
+      </ul>
+    </details>
     <details>
       <summary>Controls</summary>
       <div class="controls">
